@@ -70,7 +70,6 @@ El registro y el inicio de sesión son una **simulación con fines académicos**
 
 - Iker Mejía
 - Enrique Ramos
-- Samantha Rivas
 - Fernanda Romualdo
 
 **Asesor:** Ing. Carlos Amílcar Chávez
